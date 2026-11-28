@@ -1587,5 +1587,285 @@
     "end": "2026-11-15T11:00:12.000Z",
     "summary": "🎮 Spirit vs FURIA",
     "description": "BLAST Rivals · Fall 2026 · Playoffs"
+  },
+  "football-data-560548@sports-calendar": {
+    "id": "football-data-560548@sports-calendar",
+    "start": "2026-08-23T13:00:00.000Z",
+    "end": "2026-08-23T15:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs AFC Bournemouth",
+    "description": "Premier League"
+  },
+  "football-data-560555@sports-calendar": {
+    "id": "football-data-560555@sports-calendar",
+    "start": "2026-08-28T19:00:00.000Z",
+    "end": "2026-08-28T21:00:00.000Z",
+    "summary": "⚽ Crystal Palace FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560563@sports-calendar": {
+    "id": "football-data-560563@sports-calendar",
+    "start": "2026-09-05T14:00:00.000Z",
+    "end": "2026-09-05T16:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Coventry City FC",
+    "description": "Premier League"
+  },
+  "football-data-560590@sports-calendar": {
+    "id": "football-data-560590@sports-calendar",
+    "start": "2026-09-20T13:00:00.000Z",
+    "end": "2026-09-20T15:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Sunderland AFC",
+    "description": "Premier League"
+  },
+  "football-data-560598@sports-calendar": {
+    "id": "football-data-560598@sports-calendar",
+    "start": "2026-10-11T15:30:00.000Z",
+    "end": "2026-10-11T17:30:00.000Z",
+    "summary": "⚽ Liverpool FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560610@sports-calendar": {
+    "id": "football-data-560610@sports-calendar",
+    "start": "2026-10-17T14:00:00.000Z",
+    "end": "2026-10-17T16:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Ipswich Town FC",
+    "description": "Premier League"
+  },
+  "football-data-560614@sports-calendar": {
+    "id": "football-data-560614@sports-calendar",
+    "start": "2026-10-24T11:30:00.000Z",
+    "end": "2026-10-24T13:30:00.000Z",
+    "summary": "⚽ Aston Villa FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560641@sports-calendar": {
+    "id": "football-data-560641@sports-calendar",
+    "start": "2026-11-07T17:30:00.000Z",
+    "end": "2026-11-07T19:30:00.000Z",
+    "summary": "⚽ Nottingham Forest FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560643@sports-calendar": {
+    "id": "football-data-560643@sports-calendar",
+    "start": "2026-11-21T12:30:00.000Z",
+    "end": "2026-11-21T14:30:00.000Z",
+    "summary": "⚽ Manchester City FC vs Fulham FC",
+    "description": "Premier League"
+  },
+  "football-data-560654@sports-calendar": {
+    "id": "football-data-560654@sports-calendar",
+    "start": "2026-11-29T16:30:00.000Z",
+    "end": "2026-11-29T18:30:00.000Z",
+    "summary": "⚽ Arsenal FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560669@sports-calendar": {
+    "id": "football-data-560669@sports-calendar",
+    "start": "2026-12-02T19:30:00.000Z",
+    "end": "2026-12-02T21:30:00.000Z",
+    "summary": "⚽ Manchester City FC vs Leeds United FC",
+    "description": "Premier League"
+  },
+  "football-data-560677@sports-calendar": {
+    "id": "football-data-560677@sports-calendar",
+    "start": "2026-12-05T20:00:00.000Z",
+    "end": "2026-12-05T22:00:00.000Z",
+    "summary": "⚽ Brentford FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560689@sports-calendar": {
+    "id": "football-data-560689@sports-calendar",
+    "start": "2026-12-12T17:30:00.000Z",
+    "end": "2026-12-12T19:30:00.000Z",
+    "summary": "⚽ Manchester City FC vs Chelsea FC",
+    "description": "Premier League"
+  },
+  "football-data-560696@sports-calendar": {
+    "id": "football-data-560696@sports-calendar",
+    "start": "2026-12-19T15:00:00.000Z",
+    "end": "2026-12-19T17:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Hull City AFC",
+    "description": "Premier League"
+  },
+  "football-data-560707@sports-calendar": {
+    "id": "football-data-560707@sports-calendar",
+    "start": "2026-12-26T20:00:00.000Z",
+    "end": "2026-12-26T22:00:00.000Z",
+    "summary": "⚽ Newcastle United FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560731@sports-calendar": {
+    "id": "football-data-560731@sports-calendar",
+    "start": "2027-01-03T16:30:00.000Z",
+    "end": "2027-01-03T18:30:00.000Z",
+    "summary": "⚽ Manchester City FC vs Tottenham Hotspur FC",
+    "description": "Premier League"
+  },
+  "football-data-560733@sports-calendar": {
+    "id": "football-data-560733@sports-calendar",
+    "start": "2027-01-06T20:15:00.000Z",
+    "end": "2027-01-06T22:15:00.000Z",
+    "summary": "⚽ Leeds United FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560743@sports-calendar": {
+    "id": "football-data-560743@sports-calendar",
+    "start": "2027-01-16T15:00:00.000Z",
+    "end": "2027-01-16T17:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Nottingham Forest FC",
+    "description": "Premier League"
+  },
+  "football-data-560770@sports-calendar": {
+    "id": "football-data-560770@sports-calendar",
+    "start": "2027-01-31T16:30:00.000Z",
+    "end": "2027-01-31T18:30:00.000Z",
+    "summary": "⚽ Manchester City FC vs Arsenal FC",
+    "description": "Premier League"
+  },
+  "football-data-560778@sports-calendar": {
+    "id": "football-data-560778@sports-calendar",
+    "start": "2027-02-06T15:00:00.000Z",
+    "end": "2027-02-06T17:00:00.000Z",
+    "summary": "⚽ Fulham FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560789@sports-calendar": {
+    "id": "football-data-560789@sports-calendar",
+    "start": "2027-02-10T20:00:00.000Z",
+    "end": "2027-02-10T22:00:00.000Z",
+    "summary": "⚽ Tottenham Hotspur FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560792@sports-calendar": {
+    "id": "football-data-560792@sports-calendar",
+    "start": "2027-02-20T15:00:00.000Z",
+    "end": "2027-02-20T17:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Newcastle United FC",
+    "description": "Premier League"
+  },
+  "football-data-560811@sports-calendar": {
+    "id": "football-data-560811@sports-calendar",
+    "start": "2027-02-27T15:00:00.000Z",
+    "end": "2027-02-27T17:00:00.000Z",
+    "summary": "⚽ Hull City AFC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560826@sports-calendar": {
+    "id": "football-data-560826@sports-calendar",
+    "start": "2027-03-13T15:00:00.000Z",
+    "end": "2027-03-13T17:00:00.000Z",
+    "summary": "⚽ Coventry City FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560848@sports-calendar": {
+    "id": "football-data-560848@sports-calendar",
+    "start": "2027-04-10T14:00:00.000Z",
+    "end": "2027-04-10T16:00:00.000Z",
+    "summary": "⚽ AFC Bournemouth vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560859@sports-calendar": {
+    "id": "football-data-560859@sports-calendar",
+    "start": "2027-04-17T14:00:00.000Z",
+    "end": "2027-04-17T16:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Crystal Palace FC",
+    "description": "Premier League"
+  },
+  "football-data-560862@sports-calendar": {
+    "id": "football-data-560862@sports-calendar",
+    "start": "2027-04-24T14:00:00.000Z",
+    "end": "2027-04-24T16:00:00.000Z",
+    "summary": "⚽ Chelsea FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560876@sports-calendar": {
+    "id": "football-data-560876@sports-calendar",
+    "start": "2027-05-01T14:00:00.000Z",
+    "end": "2027-05-01T16:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Brentford FC",
+    "description": "Premier League"
+  },
+  "football-data-560882@sports-calendar": {
+    "id": "football-data-560882@sports-calendar",
+    "start": "2027-05-08T14:00:00.000Z",
+    "end": "2027-05-08T16:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Liverpool FC",
+    "description": "Premier League"
+  },
+  "football-data-560894@sports-calendar": {
+    "id": "football-data-560894@sports-calendar",
+    "start": "2027-05-15T14:00:00.000Z",
+    "end": "2027-05-15T16:00:00.000Z",
+    "summary": "⚽ Ipswich Town FC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-560911@sports-calendar": {
+    "id": "football-data-560911@sports-calendar",
+    "start": "2027-05-23T14:00:00.000Z",
+    "end": "2027-05-23T16:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Aston Villa FC",
+    "description": "Premier League"
+  },
+  "football-data-560919@sports-calendar": {
+    "id": "football-data-560919@sports-calendar",
+    "start": "2027-05-30T15:00:00.000Z",
+    "end": "2027-05-30T17:00:00.000Z",
+    "summary": "⚽ Sunderland AFC vs Manchester City FC",
+    "description": "Premier League"
+  },
+  "football-data-575326@sports-calendar": {
+    "id": "football-data-575326@sports-calendar",
+    "start": "2026-09-08T19:00:00.000Z",
+    "end": "2026-09-08T21:00:00.000Z",
+    "summary": "⚽ FC Porto vs Manchester City FC",
+    "description": "UEFA Champions League"
+  },
+  "football-data-575353@sports-calendar": {
+    "id": "football-data-575353@sports-calendar",
+    "start": "2026-10-14T19:00:00.000Z",
+    "end": "2026-10-14T21:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Paris Saint-Germain FC",
+    "description": "UEFA Champions League"
+  },
+  "football-data-575361@sports-calendar": {
+    "id": "football-data-575361@sports-calendar",
+    "start": "2026-10-20T19:00:00.000Z",
+    "end": "2026-10-20T21:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs PAE AEK",
+    "description": "UEFA Champions League"
+  },
+  "football-data-575388@sports-calendar": {
+    "id": "football-data-575388@sports-calendar",
+    "start": "2026-11-04T20:00:00.000Z",
+    "end": "2026-11-04T22:00:00.000Z",
+    "summary": "⚽ RB Leipzig vs Manchester City FC",
+    "description": "UEFA Champions League"
+  },
+  "football-data-575398@sports-calendar": {
+    "id": "football-data-575398@sports-calendar",
+    "start": "2026-11-24T20:00:00.000Z",
+    "end": "2026-11-24T22:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs SSC Napoli",
+    "description": "UEFA Champions League"
+  },
+  "football-data-575415@sports-calendar": {
+    "id": "football-data-575415@sports-calendar",
+    "start": "2026-12-08T20:00:00.000Z",
+    "end": "2026-12-08T22:00:00.000Z",
+    "summary": "⚽ FC Barcelona vs Manchester City FC",
+    "description": "UEFA Champions League"
+  },
+  "football-data-575284@sports-calendar": {
+    "id": "football-data-575284@sports-calendar",
+    "start": "2027-01-20T20:00:00.000Z",
+    "end": "2027-01-20T22:00:00.000Z",
+    "summary": "⚽ Racing Club de Lens vs Manchester City FC",
+    "description": "UEFA Champions League"
+  },
+  "football-data-575283@sports-calendar": {
+    "id": "football-data-575283@sports-calendar",
+    "start": "2027-01-27T20:00:00.000Z",
+    "end": "2027-01-27T22:00:00.000Z",
+    "summary": "⚽ Manchester City FC vs Sporting Clube de Portugal",
+    "description": "UEFA Champions League"
   }
 }
