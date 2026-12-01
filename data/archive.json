@@ -1867,5 +1867,26 @@
     "end": "2027-01-27T22:00:00.000Z",
     "summary": "⚽ Manchester City FC vs Sporting Clube de Portugal",
     "description": "UEFA Champions League"
+  },
+  "pandascore-1817136@sports-calendar": {
+    "id": "pandascore-1817136@sports-calendar",
+    "start": "2026-12-02T09:00:00.000Z",
+    "end": "2026-12-02T12:00:00.000Z",
+    "summary": "🎮 Vitality vs G2",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817141@sports-calendar": {
+    "id": "pandascore-1817141@sports-calendar",
+    "start": "2026-12-02T06:30:00.000Z",
+    "end": "2026-12-02T09:30:00.000Z",
+    "summary": "🎮 Spirit vs Astralis",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817143@sports-calendar": {
+    "id": "pandascore-1817143@sports-calendar",
+    "start": "2026-12-02T04:00:00.000Z",
+    "end": "2026-12-02T07:00:00.000Z",
+    "summary": "🎮 Team Falcons vs 100 Thieves",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
   }
 }
