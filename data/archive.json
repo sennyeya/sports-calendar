@@ -1870,23 +1870,44 @@
   },
   "pandascore-1817136@sports-calendar": {
     "id": "pandascore-1817136@sports-calendar",
-    "start": "2026-12-02T09:00:00.000Z",
-    "end": "2026-12-02T12:00:00.000Z",
+    "start": "2026-12-02T09:32:59.000Z",
+    "end": "2026-12-02T12:36:27.000Z",
     "summary": "🎮 Vitality vs G2",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   },
   "pandascore-1817141@sports-calendar": {
     "id": "pandascore-1817141@sports-calendar",
-    "start": "2026-12-02T06:30:00.000Z",
-    "end": "2026-12-02T09:30:00.000Z",
+    "start": "2026-12-02T07:18:43.000Z",
+    "end": "2026-12-02T09:07:04.000Z",
     "summary": "🎮 Spirit vs Astralis",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   },
   "pandascore-1817143@sports-calendar": {
     "id": "pandascore-1817143@sports-calendar",
-    "start": "2026-12-02T04:00:00.000Z",
-    "end": "2026-12-02T07:00:00.000Z",
+    "start": "2026-12-02T04:08:05.000Z",
+    "end": "2026-12-02T06:58:46.000Z",
     "summary": "🎮 Team Falcons vs 100 Thieves",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817156@sports-calendar": {
+    "id": "pandascore-1817156@sports-calendar",
+    "start": "2026-12-03T09:00:00.000Z",
+    "end": "2026-12-03T12:00:00.000Z",
+    "summary": "🎮 Team Falcons vs 1WIN",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817145@sports-calendar": {
+    "id": "pandascore-1817145@sports-calendar",
+    "start": "2026-12-03T09:00:00.000Z",
+    "end": "2026-12-03T12:00:00.000Z",
+    "summary": "🎮 Vitality vs Astralis",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817154@sports-calendar": {
+    "id": "pandascore-1817154@sports-calendar",
+    "start": "2026-12-03T04:00:00.000Z",
+    "end": "2026-12-03T07:00:00.000Z",
+    "summary": "🎮 Spirit vs Nemiga",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   }
 }
