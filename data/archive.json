@@ -1913,7 +1913,7 @@
   "pandascore-1817157@sports-calendar": {
     "id": "pandascore-1817157@sports-calendar",
     "start": "2026-12-04T11:06:56.000Z",
-    "end": "2026-12-04T14:06:56.000Z",
+    "end": "2026-12-04T14:01:17.000Z",
     "summary": "🎮 FUT Esports vs Spirit",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   },
@@ -1929,6 +1929,27 @@
     "start": "2026-12-04T07:10:26.000Z",
     "end": "2026-12-04T10:42:28.000Z",
     "summary": "🎮 Natus Vincere vs Vitality",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817169@sports-calendar": {
+    "id": "pandascore-1817169@sports-calendar",
+    "start": "2026-12-05T11:00:00.000Z",
+    "end": "2026-12-05T14:00:00.000Z",
+    "summary": "🎮 Aurora Gaming vs Team Falcons",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817165@sports-calendar": {
+    "id": "pandascore-1817165@sports-calendar",
+    "start": "2026-12-05T11:00:00.000Z",
+    "end": "2026-12-05T14:00:00.000Z",
+    "summary": "🎮 G2 vs Spirit",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817167@sports-calendar": {
+    "id": "pandascore-1817167@sports-calendar",
+    "start": "2026-12-05T06:00:00.000Z",
+    "end": "2026-12-05T09:00:00.000Z",
+    "summary": "🎮 NIP vs Vitality",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   }
 }
