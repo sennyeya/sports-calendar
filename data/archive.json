@@ -267,8 +267,8 @@
   },
   "football-data-560673@sports-calendar": {
     "id": "football-data-560673@sports-calendar",
-    "start": "2026-12-05T15:00:00.000Z",
-    "end": "2026-12-05T17:00:00.000Z",
+    "start": "2026-12-05T16:35:00.000Z",
+    "end": "2026-12-05T18:35:00.000Z",
     "summary": "⚽ Manchester United FC vs Coventry City FC",
     "description": "Premier League"
   },
@@ -1933,15 +1933,15 @@
   },
   "pandascore-1817169@sports-calendar": {
     "id": "pandascore-1817169@sports-calendar",
-    "start": "2026-12-05T11:00:00.000Z",
-    "end": "2026-12-05T14:00:00.000Z",
+    "start": "2026-12-05T10:53:55.000Z",
+    "end": "2026-12-05T14:43:23.000Z",
     "summary": "🎮 Aurora Gaming vs Team Falcons",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   },
   "pandascore-1817165@sports-calendar": {
     "id": "pandascore-1817165@sports-calendar",
-    "start": "2026-12-05T11:00:00.000Z",
-    "end": "2026-12-05T14:00:00.000Z",
+    "start": "2026-12-05T11:26:07.000Z",
+    "end": "2026-12-05T13:50:13.000Z",
     "summary": "🎮 G2 vs Spirit",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   },
@@ -1950,6 +1950,13 @@
     "start": "2026-12-05T06:02:26.000Z",
     "end": "2026-12-05T07:39:13.000Z",
     "summary": "🎮 NIP vs Vitality",
+    "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817173@sports-calendar": {
+    "id": "pandascore-1817173@sports-calendar",
+    "start": "2026-12-06T11:00:00.000Z",
+    "end": "2026-12-06T14:00:00.000Z",
+    "summary": "🎮 MOUZ vs Spirit",
     "description": "PGL Major · Singapore 2026 · Stage 3"
   }
 }
