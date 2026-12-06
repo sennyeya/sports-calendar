@@ -1954,9 +1954,16 @@
   },
   "pandascore-1817173@sports-calendar": {
     "id": "pandascore-1817173@sports-calendar",
-    "start": "2026-12-06T11:00:00.000Z",
-    "end": "2026-12-06T14:00:00.000Z",
+    "start": "2026-12-06T12:24:27.000Z",
+    "end": "2026-12-06T15:24:27.000Z",
     "summary": "🎮 MOUZ vs Spirit",
     "description": "PGL Major · Singapore 2026 · Stage 3"
+  },
+  "pandascore-1817175@sports-calendar": {
+    "id": "pandascore-1817175@sports-calendar",
+    "start": "2026-12-10T12:00:00.000Z",
+    "end": "2026-12-10T15:00:00.000Z",
+    "summary": "🎮 THE ONE vs Vitality",
+    "description": "PGL Major · Singapore 2026 · Playoffs"
   }
 }
